@@ -1,0 +1,93 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+.site-header
+{
+   background-color: black;
+   color: white;
+   padding: 20px;
+   text-align: center;  
+}
+.menu .menu-link-container
+{
+    list-style: none;
+}
+.menu-link-container
+{
+    display: flex;
+    width: 50%;
+    justify-content: space-between;
+}
+.menu-link a
+{
+    color: white;
+    text-decoration: none;
+}
+.menu
+{
+    display: flex;
+    flex-direction: row;
+    width: 30%;
+    justify-content: space-between;
+}
+.menu-bar-flex
+{
+    display: flex;
+    justify-content: space-around;
+}
+.submit-btn
+{
+    background-color: black;
+    color: yellow;
+    text-decoration: none;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+main
+{
+    width: 60%; 
+    text-align: center;
+    margin: 100px auto 100px auto;
+}
+main h2
+{
+    font-size: 52px;
+    width: 50%;
+}
+main p
+{
+    font-size: 14px;
+    color: pink;
+    margin-top: 20px;
+}
+h2
+{
+    text-align: center;
+}
+.submit-btn
+{
+    background-color: yellow;
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+}
+.flex-section
+{
+    display: flex;
+}
+.card
+{
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 30%;
+}
+img
+{
+    max-width: 100%;
+}

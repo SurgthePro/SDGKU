@@ -1,0 +1,62 @@
+/*Global*/
+*
+{
+    margin: 0;
+}
+body
+{
+    font-family: arial;
+    background-color: white;
+}
+/*Header*/
+header
+{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav ul
+{
+    font-style: none;
+}
+nav a
+{
+    color: white;
+    text-decorations: none;
+}
+.menu-bar-flex
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.menu
+{
+    display: flex;
+    width: 30%;
+    flex-direction: row;
+    justify-content: space-between;
+}
+a
+{
+    color: yellow;
+}
+/*Main*/
+main
+{
+    width: 60%;
+    text-align: center;
+    margin: 100px auto 100px auto;
+}
+main h2
+{
+    font-size: 52px;
+    /*width: 50%; */
+}
+main p
+{
+    font-size: 14px;
+    color: pink;
+    margin-top: 20px;
+}
